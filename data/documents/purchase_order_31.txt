@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5030
+Supplier: Pinnacle Metals
+Item: CCTV Cameras
+Quantity: 230
+Unit Price: $456
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

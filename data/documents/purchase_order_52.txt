@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5051
+Supplier: Zenith Traders
+Item: Steel Sheets
+Quantity: 462
+Unit Price: $265
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

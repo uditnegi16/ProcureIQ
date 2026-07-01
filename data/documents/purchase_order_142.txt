@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5141
+Supplier: BluePeak Solutions
+Item: Packaging Material
+Quantity: 252
+Unit Price: $1087
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

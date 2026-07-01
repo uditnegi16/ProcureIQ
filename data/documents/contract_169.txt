@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1168
+Supplier: Zenith Traders
+Item: CCTV Cameras
+Contract Value: $355999
+Start Date: 2025-08-01
+End Date: 2027-03-28
+Payment Terms: Net 45
+Delivery Terms: CIF
+
+The supplier agrees to provide CCTV Cameras.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5014
+Supplier: Vertex Supplies
+Item: Packaging Material
+Quantity: 116
+Unit Price: $2451
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5010
+Supplier: Pinnacle Metals
+Item: Printer Toner
+Quantity: 41
+Unit Price: $1680
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5115
+Supplier: BluePeak Solutions
+Item: Steel Sheets
+Quantity: 494
+Unit Price: $959
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

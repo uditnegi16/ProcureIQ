@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5038
+Supplier: Skyline Manufacturing
+Item: Steel Sheets
+Quantity: 220
+Unit Price: $1498
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

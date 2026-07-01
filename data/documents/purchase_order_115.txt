@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5114
+Supplier: Prime Logistics
+Item: Servers
+Quantity: 473
+Unit Price: $2152
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

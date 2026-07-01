@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5046
+Supplier: Prime Logistics
+Item: Printer Toner
+Quantity: 189
+Unit Price: $75
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

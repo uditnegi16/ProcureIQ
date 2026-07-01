@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1118
+Supplier: Pinnacle Metals
+Item: Servers
+Contract Value: $253727
+Start Date: 2025-07-01
+End Date: 2027-12-28
+Payment Terms: Net 60
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

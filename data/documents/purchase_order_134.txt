@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5133
+Supplier: BluePeak Solutions
+Item: Printer Toner
+Quantity: 139
+Unit Price: $116
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1010
+Supplier: Orion Systems
+Item: Printer Toner
+Contract Value: $95277
+Start Date: 2025-06-01
+End Date: 2027-06-28
+Payment Terms: Net 30
+Delivery Terms: CIF
+
+The supplier agrees to provide Printer Toner.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

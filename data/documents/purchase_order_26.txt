@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5025
+Supplier: Orion Systems
+Item: Industrial Valves
+Quantity: 228
+Unit Price: $2860
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

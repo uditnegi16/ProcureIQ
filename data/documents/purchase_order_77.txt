@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5076
+Supplier: Orion Systems
+Item: CCTV Cameras
+Quantity: 399
+Unit Price: $2423
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

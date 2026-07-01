@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1056
+Supplier: Pinnacle Metals
+Item: Laptops
+Contract Value: $360152
+Start Date: 2025-09-01
+End Date: 2027-05-28
+Payment Terms: Net 60
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Laptops.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

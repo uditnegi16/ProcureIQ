@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5082
+Supplier: Vertex Supplies
+Item: CCTV Cameras
+Quantity: 314
+Unit Price: $2126
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

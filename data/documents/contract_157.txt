@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1156
+Supplier: BluePeak Solutions
+Item: Packaging Material
+Contract Value: $29239
+Start Date: 2025-08-01
+End Date: 2027-02-28
+Payment Terms: Net 45
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

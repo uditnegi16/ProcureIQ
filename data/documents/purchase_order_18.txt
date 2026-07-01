@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5017
+Supplier: Pinnacle Metals
+Item: Safety Helmets
+Quantity: 418
+Unit Price: $764
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5142
+Supplier: Global Components
+Item: Safety Helmets
+Quantity: 192
+Unit Price: $245
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

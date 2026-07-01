@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8004
+Requested Item: Laptops
+Required Quantity: 126
+Submission Deadline: 2026-11-15
+
+Suppliers should submit technical and commercial proposals.

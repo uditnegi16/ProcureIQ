@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5031
+Supplier: Vertex Supplies
+Item: Packaging Material
+Quantity: 379
+Unit Price: $930
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

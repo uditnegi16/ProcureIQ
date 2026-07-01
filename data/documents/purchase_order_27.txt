@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5026
+Supplier: Orion Systems
+Item: Servers
+Quantity: 47
+Unit Price: $380
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

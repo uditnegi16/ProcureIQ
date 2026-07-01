@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5109
+Supplier: Orion Systems
+Item: Servers
+Quantity: 403
+Unit Price: $1204
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

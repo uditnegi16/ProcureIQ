@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1007
+Supplier: Vertex Supplies
+Item: Industrial Valves
+Contract Value: $51313
+Start Date: 2025-09-01
+End Date: 2027-05-28
+Payment Terms: Net 60
+Delivery Terms: CIF
+
+The supplier agrees to provide Industrial Valves.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5019
+Supplier: Zenith Traders
+Item: Printer Toner
+Quantity: 18
+Unit Price: $763
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

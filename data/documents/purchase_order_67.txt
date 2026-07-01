@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5066
+Supplier: BluePeak Solutions
+Item: Safety Helmets
+Quantity: 68
+Unit Price: $1709
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

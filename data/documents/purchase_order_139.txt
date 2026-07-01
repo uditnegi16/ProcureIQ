@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5138
+Supplier: NovaTech
+Item: Office Chairs
+Quantity: 42
+Unit Price: $2982
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

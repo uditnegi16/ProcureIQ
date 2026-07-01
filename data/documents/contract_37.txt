@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1036
+Supplier: Global Components
+Item: Steel Sheets
+Contract Value: $60819
+Start Date: 2025-11-01
+End Date: 2027-07-28
+Payment Terms: Net 45
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Steel Sheets.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

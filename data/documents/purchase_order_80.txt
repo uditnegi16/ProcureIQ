@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5079
+Supplier: Prime Logistics
+Item: Safety Helmets
+Quantity: 312
+Unit Price: $280
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

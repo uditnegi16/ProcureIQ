@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5065
+Supplier: Zenith Traders
+Item: Industrial Valves
+Quantity: 303
+Unit Price: $1706
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

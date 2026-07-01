@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5137
+Supplier: NovaTech
+Item: Servers
+Quantity: 366
+Unit Price: $2010
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

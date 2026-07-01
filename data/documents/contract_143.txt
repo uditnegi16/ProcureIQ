@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1142
+Supplier: NovaTech
+Item: Network Switches
+Contract Value: $101128
+Start Date: 2025-09-01
+End Date: 2027-02-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Network Switches.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

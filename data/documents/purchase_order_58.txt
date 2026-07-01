@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5057
+Supplier: Prime Logistics
+Item: Laptops
+Quantity: 122
+Unit Price: $1668
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5075
+Supplier: Vertex Supplies
+Item: Office Chairs
+Quantity: 497
+Unit Price: $2622
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1162
+Supplier: Prime Logistics
+Item: Packaging Material
+Contract Value: $17169
+Start Date: 2025-09-01
+End Date: 2027-07-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

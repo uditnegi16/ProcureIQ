@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1035
+Supplier: NovaTech
+Item: CCTV Cameras
+Contract Value: $312100
+Start Date: 2025-08-01
+End Date: 2027-04-28
+Payment Terms: Net 45
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide CCTV Cameras.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

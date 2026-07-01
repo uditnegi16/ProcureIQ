@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5122
+Supplier: Prime Logistics
+Item: Network Switches
+Quantity: 437
+Unit Price: $662
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

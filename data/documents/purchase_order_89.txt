@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5088
+Supplier: Orion Systems
+Item: Packaging Material
+Quantity: 277
+Unit Price: $2547
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1030
+Supplier: Global Components
+Item: Safety Helmets
+Contract Value: $219186
+Start Date: 2025-11-01
+End Date: 2027-11-28
+Payment Terms: Net 45
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Safety Helmets.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

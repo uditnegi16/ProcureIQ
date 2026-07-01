@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5095
+Supplier: BluePeak Solutions
+Item: Office Chairs
+Quantity: 314
+Unit Price: $2953
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

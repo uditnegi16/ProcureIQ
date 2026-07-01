@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5111
+Supplier: Zenith Traders
+Item: Office Chairs
+Quantity: 456
+Unit Price: $1074
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

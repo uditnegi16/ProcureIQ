@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8005
+Requested Item: Industrial Valves
+Required Quantity: 422
+Submission Deadline: 2026-09-15
+
+Suppliers should submit technical and commercial proposals.

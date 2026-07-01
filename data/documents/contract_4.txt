@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1003
+Supplier: Global Components
+Item: Packaging Material
+Contract Value: $229949
+Start Date: 2025-04-01
+End Date: 2027-08-28
+Payment Terms: Net 60
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5135
+Supplier: Vertex Supplies
+Item: CCTV Cameras
+Quantity: 386
+Unit Price: $1411
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

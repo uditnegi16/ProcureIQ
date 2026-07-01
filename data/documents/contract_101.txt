@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1100
+Supplier: Global Components
+Item: Servers
+Contract Value: $125040
+Start Date: 2025-05-01
+End Date: 2027-07-28
+Payment Terms: Net 45
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

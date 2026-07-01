@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1172
+Supplier: BluePeak Solutions
+Item: Office Chairs
+Contract Value: $269694
+Start Date: 2025-01-01
+End Date: 2027-03-28
+Payment Terms: Net 60
+Delivery Terms: CIF
+
+The supplier agrees to provide Office Chairs.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

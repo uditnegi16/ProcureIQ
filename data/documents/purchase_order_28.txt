@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5027
+Supplier: Zenith Traders
+Item: Office Chairs
+Quantity: 43
+Unit Price: $566
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

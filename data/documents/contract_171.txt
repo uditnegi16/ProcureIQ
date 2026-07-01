@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1170
+Supplier: Skyline Manufacturing
+Item: Network Switches
+Contract Value: $375690
+Start Date: 2025-04-01
+End Date: 2027-10-28
+Payment Terms: Net 45
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Network Switches.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

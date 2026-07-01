@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5018
+Supplier: ABC Industries
+Item: Office Chairs
+Quantity: 17
+Unit Price: $1517
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

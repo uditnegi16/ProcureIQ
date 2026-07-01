@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8098
+Requested Item: Safety Helmets
+Required Quantity: 125
+Submission Deadline: 2026-07-15
+
+Suppliers should submit technical and commercial proposals.

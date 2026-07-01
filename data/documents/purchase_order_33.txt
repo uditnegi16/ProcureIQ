@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5032
+Supplier: Orion Systems
+Item: Network Switches
+Quantity: 221
+Unit Price: $1438
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

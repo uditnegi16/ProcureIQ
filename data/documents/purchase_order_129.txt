@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5128
+Supplier: Prime Logistics
+Item: Industrial Valves
+Quantity: 10
+Unit Price: $2568
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

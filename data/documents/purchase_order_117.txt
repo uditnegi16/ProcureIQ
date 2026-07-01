@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5116
+Supplier: Skyline Manufacturing
+Item: Laptops
+Quantity: 222
+Unit Price: $268
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

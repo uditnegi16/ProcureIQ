@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1055
+Supplier: NovaTech
+Item: Servers
+Contract Value: $447122
+Start Date: 2025-09-01
+End Date: 2027-12-28
+Payment Terms: Net 45
+Delivery Terms: CIF
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

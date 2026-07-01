@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5127
+Supplier: Pinnacle Metals
+Item: CCTV Cameras
+Quantity: 133
+Unit Price: $2993
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

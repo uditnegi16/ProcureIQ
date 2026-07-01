@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5049
+Supplier: BluePeak Solutions
+Item: Industrial Valves
+Quantity: 242
+Unit Price: $1446
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

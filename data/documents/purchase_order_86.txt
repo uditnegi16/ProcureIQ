@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5085
+Supplier: Pinnacle Metals
+Item: Office Chairs
+Quantity: 500
+Unit Price: $303
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

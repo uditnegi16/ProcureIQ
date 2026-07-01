@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5000
+Supplier: Global Components
+Item: Servers
+Quantity: 22
+Unit Price: $2587
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

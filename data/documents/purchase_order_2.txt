@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5001
+Supplier: Skyline Manufacturing
+Item: CCTV Cameras
+Quantity: 123
+Unit Price: $2702
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

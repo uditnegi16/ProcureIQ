@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5119
+Supplier: Skyline Manufacturing
+Item: Office Chairs
+Quantity: 80
+Unit Price: $206
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

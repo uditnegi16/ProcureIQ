@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5006
+Supplier: Pinnacle Metals
+Item: Industrial Valves
+Quantity: 310
+Unit Price: $682
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

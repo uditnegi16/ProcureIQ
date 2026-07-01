@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5084
+Supplier: Zenith Traders
+Item: Network Switches
+Quantity: 174
+Unit Price: $2528
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

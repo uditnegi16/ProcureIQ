@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1199
+Supplier: Prime Logistics
+Item: CCTV Cameras
+Contract Value: $209767
+Start Date: 2025-11-01
+End Date: 2027-06-28
+Payment Terms: Net 30
+Delivery Terms: CIF
+
+The supplier agrees to provide CCTV Cameras.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

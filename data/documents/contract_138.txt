@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1137
+Supplier: ABC Industries
+Item: Office Chairs
+Contract Value: $88222
+Start Date: 2025-10-01
+End Date: 2027-05-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Office Chairs.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

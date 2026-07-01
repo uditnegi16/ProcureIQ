@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5104
+Supplier: NovaTech
+Item: Office Chairs
+Quantity: 435
+Unit Price: $2887
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

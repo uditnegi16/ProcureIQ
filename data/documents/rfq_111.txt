@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8110
+Requested Item: Office Chairs
+Required Quantity: 385
+Submission Deadline: 2026-10-15
+
+Suppliers should submit technical and commercial proposals.

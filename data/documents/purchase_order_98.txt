@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5097
+Supplier: NovaTech
+Item: Packaging Material
+Quantity: 57
+Unit Price: $2696
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

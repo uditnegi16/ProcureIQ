@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5101
+Supplier: Vertex Supplies
+Item: Safety Helmets
+Quantity: 442
+Unit Price: $464
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

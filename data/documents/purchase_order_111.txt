@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5110
+Supplier: Pinnacle Metals
+Item: Packaging Material
+Quantity: 224
+Unit Price: $713
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

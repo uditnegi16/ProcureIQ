@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1128
+Supplier: Skyline Manufacturing
+Item: Servers
+Contract Value: $152038
+Start Date: 2025-05-01
+End Date: 2027-05-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

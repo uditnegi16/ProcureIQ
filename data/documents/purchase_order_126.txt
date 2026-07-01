@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5125
+Supplier: BluePeak Solutions
+Item: CCTV Cameras
+Quantity: 244
+Unit Price: $307
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

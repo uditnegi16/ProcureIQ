@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5003
+Supplier: NovaTech
+Item: Laptops
+Quantity: 494
+Unit Price: $202
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

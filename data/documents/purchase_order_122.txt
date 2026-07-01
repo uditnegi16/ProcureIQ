@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5121
+Supplier: Orion Systems
+Item: CCTV Cameras
+Quantity: 12
+Unit Price: $374
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

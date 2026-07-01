@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8142
+Requested Item: Network Switches
+Required Quantity: 756
+Submission Deadline: 2026-12-15
+
+Suppliers should submit technical and commercial proposals.

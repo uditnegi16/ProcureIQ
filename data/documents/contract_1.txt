@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1000
+Supplier: Vertex Supplies
+Item: Laptops
+Contract Value: $398786
+Start Date: 2025-05-01
+End Date: 2027-04-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Laptops.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

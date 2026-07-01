@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5061
+Supplier: NovaTech
+Item: Industrial Valves
+Quantity: 282
+Unit Price: $2932
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

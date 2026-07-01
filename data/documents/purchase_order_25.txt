@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5024
+Supplier: Prime Logistics
+Item: Servers
+Quantity: 339
+Unit Price: $177
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

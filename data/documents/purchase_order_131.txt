@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5130
+Supplier: Vertex Supplies
+Item: Packaging Material
+Quantity: 194
+Unit Price: $327
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

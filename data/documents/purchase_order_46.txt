@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5045
+Supplier: Prime Logistics
+Item: Laptops
+Quantity: 102
+Unit Price: $1169
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5044
+Supplier: Zenith Traders
+Item: Packaging Material
+Quantity: 23
+Unit Price: $2544
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

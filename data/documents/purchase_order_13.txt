@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5012
+Supplier: Global Components
+Item: CCTV Cameras
+Quantity: 20
+Unit Price: $257
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

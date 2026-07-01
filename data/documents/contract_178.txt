@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1177
+Supplier: Pinnacle Metals
+Item: Laptops
+Contract Value: $333726
+Start Date: 2025-02-01
+End Date: 2027-04-28
+Payment Terms: Net 60
+Delivery Terms: CIF
+
+The supplier agrees to provide Laptops.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

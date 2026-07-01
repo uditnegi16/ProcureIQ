@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5086
+Supplier: Vertex Supplies
+Item: Printer Toner
+Quantity: 375
+Unit Price: $395
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

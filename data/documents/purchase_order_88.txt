@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5087
+Supplier: NovaTech
+Item: Laptops
+Quantity: 136
+Unit Price: $2948
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

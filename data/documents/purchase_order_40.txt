@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5039
+Supplier: BluePeak Solutions
+Item: Laptops
+Quantity: 157
+Unit Price: $2509
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

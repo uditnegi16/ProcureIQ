@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5037
+Supplier: Pinnacle Metals
+Item: Laptops
+Quantity: 310
+Unit Price: $2350
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

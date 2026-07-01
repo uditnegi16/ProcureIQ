@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5053
+Supplier: Prime Logistics
+Item: Servers
+Quantity: 348
+Unit Price: $1786
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

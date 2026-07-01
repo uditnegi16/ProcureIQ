@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5103
+Supplier: Zenith Traders
+Item: Office Chairs
+Quantity: 315
+Unit Price: $1593
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

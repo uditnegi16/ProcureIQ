@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5020
+Supplier: ABC Industries
+Item: Office Chairs
+Quantity: 389
+Unit Price: $1774
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

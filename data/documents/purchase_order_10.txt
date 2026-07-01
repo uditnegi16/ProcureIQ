@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5009
+Supplier: Global Components
+Item: Printer Toner
+Quantity: 60
+Unit Price: $2858
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

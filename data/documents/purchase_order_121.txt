@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5120
+Supplier: Orion Systems
+Item: Office Chairs
+Quantity: 398
+Unit Price: $2939
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

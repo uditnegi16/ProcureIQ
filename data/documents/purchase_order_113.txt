@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5112
+Supplier: Orion Systems
+Item: Printer Toner
+Quantity: 293
+Unit Price: $470
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

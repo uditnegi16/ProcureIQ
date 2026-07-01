@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5055
+Supplier: Pinnacle Metals
+Item: Steel Sheets
+Quantity: 186
+Unit Price: $1810
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

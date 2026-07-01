@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5060
+Supplier: ABC Industries
+Item: Servers
+Quantity: 392
+Unit Price: $1813
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5004
+Supplier: Orion Systems
+Item: Steel Sheets
+Quantity: 59
+Unit Price: $1011
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

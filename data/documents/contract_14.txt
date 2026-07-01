@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1013
+Supplier: Pinnacle Metals
+Item: Network Switches
+Contract Value: $368935
+Start Date: 2025-06-01
+End Date: 2027-01-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Network Switches.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

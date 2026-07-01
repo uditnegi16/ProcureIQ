@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8106
+Requested Item: Laptops
+Required Quantity: 96
+Submission Deadline: 2026-01-15
+
+Suppliers should submit technical and commercial proposals.

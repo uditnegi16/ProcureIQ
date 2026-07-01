@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1078
+Supplier: Prime Logistics
+Item: Industrial Valves
+Contract Value: $181013
+Start Date: 2025-07-01
+End Date: 2027-12-28
+Payment Terms: Net 45
+Delivery Terms: CIF
+
+The supplier agrees to provide Industrial Valves.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

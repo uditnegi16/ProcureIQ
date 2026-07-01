@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1086
+Supplier: Vertex Supplies
+Item: Servers
+Contract Value: $227286
+Start Date: 2025-11-01
+End Date: 2027-10-28
+Payment Terms: Net 30
+Delivery Terms: CIF
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

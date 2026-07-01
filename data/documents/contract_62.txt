@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1061
+Supplier: Prime Logistics
+Item: Office Chairs
+Contract Value: $398618
+Start Date: 2025-08-01
+End Date: 2027-09-28
+Payment Terms: Net 60
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Office Chairs.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

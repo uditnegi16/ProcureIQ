@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1159
+Supplier: Zenith Traders
+Item: Servers
+Contract Value: $337894
+Start Date: 2025-08-01
+End Date: 2027-01-28
+Payment Terms: Net 30
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Servers.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

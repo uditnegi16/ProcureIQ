@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8051
+Requested Item: Steel Sheets
+Required Quantity: 306
+Submission Deadline: 2026-04-15
+
+Suppliers should submit technical and commercial proposals.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5035
+Supplier: NovaTech
+Item: Servers
+Quantity: 44
+Unit Price: $423
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

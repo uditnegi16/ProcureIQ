@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5074
+Supplier: Prime Logistics
+Item: Network Switches
+Quantity: 98
+Unit Price: $2517
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

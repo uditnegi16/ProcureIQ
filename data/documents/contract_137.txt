@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1136
+Supplier: Vertex Supplies
+Item: Steel Sheets
+Contract Value: $220086
+Start Date: 2025-08-01
+End Date: 2027-02-28
+Payment Terms: Net 60
+Delivery Terms: CIF
+
+The supplier agrees to provide Steel Sheets.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

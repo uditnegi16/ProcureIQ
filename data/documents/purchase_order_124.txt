@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5123
+Supplier: Zenith Traders
+Item: Packaging Material
+Quantity: 226
+Unit Price: $505
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

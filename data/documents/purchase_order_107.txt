@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5106
+Supplier: Global Components
+Item: Servers
+Quantity: 322
+Unit Price: $1217
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5098
+Supplier: BluePeak Solutions
+Item: Packaging Material
+Quantity: 195
+Unit Price: $124
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

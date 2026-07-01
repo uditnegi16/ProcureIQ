@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5064
+Supplier: ABC Industries
+Item: Servers
+Quantity: 481
+Unit Price: $368
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

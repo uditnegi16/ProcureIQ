@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5072
+Supplier: Vertex Supplies
+Item: Packaging Material
+Quantity: 271
+Unit Price: $844
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

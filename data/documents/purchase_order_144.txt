@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5143
+Supplier: Skyline Manufacturing
+Item: Safety Helmets
+Quantity: 73
+Unit Price: $1557
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

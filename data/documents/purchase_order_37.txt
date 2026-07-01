@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5036
+Supplier: Vertex Supplies
+Item: Industrial Valves
+Quantity: 59
+Unit Price: $1576
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

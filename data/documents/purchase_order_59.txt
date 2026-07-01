@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5058
+Supplier: ABC Industries
+Item: Laptops
+Quantity: 114
+Unit Price: $1284
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

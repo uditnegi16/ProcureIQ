@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5047
+Supplier: NovaTech
+Item: CCTV Cameras
+Quantity: 346
+Unit Price: $1691
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

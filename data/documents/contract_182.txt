@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1181
+Supplier: Global Components
+Item: Packaging Material
+Contract Value: $226033
+Start Date: 2025-10-01
+End Date: 2027-11-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

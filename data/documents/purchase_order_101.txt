@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5100
+Supplier: Orion Systems
+Item: Network Switches
+Quantity: 125
+Unit Price: $613
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

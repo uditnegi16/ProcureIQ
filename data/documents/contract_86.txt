@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1085
+Supplier: Global Components
+Item: Office Chairs
+Contract Value: $22805
+Start Date: 2025-01-01
+End Date: 2027-04-28
+Payment Terms: Net 45
+Delivery Terms: CIF
+
+The supplier agrees to provide Office Chairs.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

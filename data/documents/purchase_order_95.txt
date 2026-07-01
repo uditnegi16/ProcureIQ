@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5094
+Supplier: NovaTech
+Item: Printer Toner
+Quantity: 168
+Unit Price: $2737
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

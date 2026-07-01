@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1146
+Supplier: BluePeak Solutions
+Item: Steel Sheets
+Contract Value: $295507
+Start Date: 2025-04-01
+End Date: 2027-11-28
+Payment Terms: Net 30
+Delivery Terms: Delivered Duty Paid
+
+The supplier agrees to provide Steel Sheets.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

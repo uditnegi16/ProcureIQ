@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5078
+Supplier: NovaTech
+Item: Servers
+Quantity: 44
+Unit Price: $1970
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

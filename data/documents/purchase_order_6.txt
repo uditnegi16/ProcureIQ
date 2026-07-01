@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5005
+Supplier: NovaTech
+Item: Industrial Valves
+Quantity: 242
+Unit Price: $1569
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

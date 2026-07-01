@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5096
+Supplier: Prime Logistics
+Item: Packaging Material
+Quantity: 202
+Unit Price: $2685
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

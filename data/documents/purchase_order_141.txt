@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5140
+Supplier: ABC Industries
+Item: Printer Toner
+Quantity: 487
+Unit Price: $1320
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

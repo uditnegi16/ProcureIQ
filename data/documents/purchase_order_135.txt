@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5134
+Supplier: Vertex Supplies
+Item: Printer Toner
+Quantity: 133
+Unit Price: $2741
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5042
+Supplier: Pinnacle Metals
+Item: Printer Toner
+Quantity: 68
+Unit Price: $1191
+Delivery City: Hyderabad
+
+Purchase order approved by Procurement Department.

@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5117
+Supplier: Pinnacle Metals
+Item: Printer Toner
+Quantity: 130
+Unit Price: $1631
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

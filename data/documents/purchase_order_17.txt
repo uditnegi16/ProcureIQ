@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5016
+Supplier: ABC Industries
+Item: Safety Helmets
+Quantity: 449
+Unit Price: $642
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

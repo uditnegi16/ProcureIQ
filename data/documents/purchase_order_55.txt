@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5054
+Supplier: Zenith Traders
+Item: Servers
+Quantity: 222
+Unit Price: $1168
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

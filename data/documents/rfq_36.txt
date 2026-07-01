@@ -1,0 +1,7 @@
+Document Type: RFQ
+RFQ Number: RFQ-8035
+Requested Item: CCTV Cameras
+Required Quantity: 427
+Submission Deadline: 2026-08-15
+
+Suppliers should submit technical and commercial proposals.

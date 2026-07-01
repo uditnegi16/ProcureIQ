@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1069
+Supplier: Orion Systems
+Item: Network Switches
+Contract Value: $114633
+Start Date: 2025-08-01
+End Date: 2027-06-28
+Payment Terms: Net 45
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Network Switches.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

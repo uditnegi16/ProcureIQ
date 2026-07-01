@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5056
+Supplier: Prime Logistics
+Item: CCTV Cameras
+Quantity: 259
+Unit Price: $2208
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

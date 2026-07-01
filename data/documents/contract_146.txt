@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1145
+Supplier: Global Components
+Item: Safety Helmets
+Contract Value: $423048
+Start Date: 2025-11-01
+End Date: 2027-10-28
+Payment Terms: Net 60
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Safety Helmets.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

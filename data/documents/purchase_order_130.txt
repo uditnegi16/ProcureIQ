@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5129
+Supplier: Global Components
+Item: CCTV Cameras
+Quantity: 223
+Unit Price: $817
+Delivery City: Chennai
+
+Purchase order approved by Procurement Department.

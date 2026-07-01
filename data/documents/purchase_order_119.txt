@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5118
+Supplier: Skyline Manufacturing
+Item: Network Switches
+Quantity: 24
+Unit Price: $1355
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

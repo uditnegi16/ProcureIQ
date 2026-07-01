@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1018
+Supplier: NovaTech
+Item: Packaging Material
+Contract Value: $268744
+Start Date: 2025-02-01
+End Date: 2027-01-28
+Payment Terms: Net 30
+Delivery Terms: FOB Origin
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

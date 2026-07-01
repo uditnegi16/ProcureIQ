@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5002
+Supplier: Orion Systems
+Item: Safety Helmets
+Quantity: 342
+Unit Price: $1722
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

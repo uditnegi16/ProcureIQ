@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5008
+Supplier: ABC Industries
+Item: Printer Toner
+Quantity: 121
+Unit Price: $1866
+Delivery City: Pune
+
+Purchase order approved by Procurement Department.

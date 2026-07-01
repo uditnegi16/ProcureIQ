@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5041
+Supplier: NovaTech
+Item: Servers
+Quantity: 124
+Unit Price: $493
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

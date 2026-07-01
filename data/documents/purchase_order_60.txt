@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5059
+Supplier: NovaTech
+Item: Safety Helmets
+Quantity: 158
+Unit Price: $1393
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.

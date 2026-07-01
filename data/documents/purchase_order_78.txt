@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5077
+Supplier: Zenith Traders
+Item: CCTV Cameras
+Quantity: 175
+Unit Price: $2619
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

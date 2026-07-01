@@ -1,0 +1,13 @@
+Document Type: Supplier Contract
+Contract ID: CNT-1124
+Supplier: Orion Systems
+Item: Packaging Material
+Contract Value: $407496
+Start Date: 2025-04-01
+End Date: 2027-12-28
+Payment Terms: Net 45
+Delivery Terms: CIF
+
+The supplier agrees to provide Packaging Material.
+Late delivery penalty is 2% per delayed week.
+Invoices require procurement approval.

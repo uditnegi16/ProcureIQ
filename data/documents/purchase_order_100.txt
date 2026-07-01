@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5099
+Supplier: Prime Logistics
+Item: Office Chairs
+Quantity: 496
+Unit Price: $927
+Delivery City: Bengaluru
+
+Purchase order approved by Procurement Department.

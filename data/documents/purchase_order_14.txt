@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5013
+Supplier: Global Components
+Item: Office Chairs
+Quantity: 412
+Unit Price: $2362
+Delivery City: Mumbai
+
+Purchase order approved by Procurement Department.

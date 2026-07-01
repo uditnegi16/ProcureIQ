@@ -1,0 +1,9 @@
+Document Type: Purchase Order
+PO Number: PO-5011
+Supplier: Global Components
+Item: Steel Sheets
+Quantity: 495
+Unit Price: $1912
+Delivery City: Delhi
+
+Purchase order approved by Procurement Department.
