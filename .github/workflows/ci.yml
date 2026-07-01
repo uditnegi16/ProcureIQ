@@ -25,6 +25,6 @@ jobs:
 
       - name: Import Check
         run: |
-          python -c "import app"
-          python -c "import api"
-          python -c "import rag_pipeline"
+          python -m py_compile app.py
+          python -m py_compile api.py
+          python -m py_compile rag_pipeline.py

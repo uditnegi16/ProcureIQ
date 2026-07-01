@@ -60,18 +60,28 @@ def contract(i):
 
     return f"""
 Document Type: Supplier Contract
+
 Contract ID: CNT-{1000+i}
+
 Supplier: {supplier}
+
 Item: {item}
+
 Contract Value: ${random.randint(10000,500000)}
+
 Start Date: 2025-{random.randint(1,12):02d}-01
+
 End Date: 2027-{random.randint(1,12):02d}-28
+
 Payment Terms: {random.choice(payment_terms)}
+
 Delivery Terms: {random.choice(delivery_terms)}
 
-The supplier agrees to provide {item}.
-Late delivery penalty is 2% per delayed week.
 Invoices require procurement approval.
+
+Late delivery penalty is 2% per delayed week.
+
+The supplier agrees to deliver all contracted goods according to agreed specifications.
 """.strip()
 
 
@@ -96,13 +106,20 @@ def rfq(i):
     item = random.choice(items)
 
     return f"""
-Document Type: RFQ
+Document Type: Request For Quotation
+
 RFQ Number: RFQ-{8000+i}
+
 Requested Item: {item}
+
 Required Quantity: {random.randint(50,1000)}
+
 Submission Deadline: 2026-{random.randint(1,12):02d}-15
 
-Suppliers should submit technical and commercial proposals.
+Purpose:
+Collect technical and commercial quotations from qualified suppliers.
+
+Evaluation is based on technical compliance, price and delivery schedule.
 """.strip()
 
 
@@ -112,26 +129,17 @@ Document Type: Procurement Policy
 
 Policy ID: POL-{200+i}
 
-Competitive bidding is mandatory above $50000.
+Competitive bidding is mandatory for procurements above $50000.
 
-Minimum three supplier quotations are required.
+A minimum of three supplier quotations must be obtained before vendor selection.
 
-Conflict of interest declarations are mandatory.
+Conflict of interest declarations are mandatory for every procurement committee member.
+
+Purchase orders require procurement approval before invoice processing.
+
+Emergency procurement requires written approval from the Head of Procurement.
+
+Suppliers must comply with all contractual obligations.
 
 Revision {i}
 """.strip()
-
-
-for i in range(200):
-    (OUTPUT_DIR / f"contract_{i+1}.txt").write_text(contract(i), encoding="utf-8")
-
-for i in range(150):
-    (OUTPUT_DIR / f"purchase_order_{i+1}.txt").write_text(po(i), encoding="utf-8")
-
-for i in range(150):
-    (OUTPUT_DIR / f"rfq_{i+1}.txt").write_text(rfq(i), encoding="utf-8")
-
-for i in range(100):
-    (OUTPUT_DIR / f"policy_{i+1}.txt").write_text(policy(i), encoding="utf-8")
-
-print(f"Generated {len(list(OUTPUT_DIR.glob('*.txt')))} documents.")

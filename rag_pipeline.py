@@ -34,7 +34,7 @@ llm = ChatGroq(
 
 def query_rag(question: str):
 
-    docs = vectordb.similarity_search(question, k=8)
+    docs = vectordb.similarity_search(question, k=12)
 
     pairs = [[question, d.page_content] for d in docs]
 
@@ -46,7 +46,7 @@ def query_rag(question: str):
         reverse=True,
     )
 
-    top_docs = [doc for _, doc in ranked[:4]]
+    top_docs = [doc for _, doc in ranked[:6]]
 
     context = "\n\n".join(doc.page_content for doc in top_docs)
 
